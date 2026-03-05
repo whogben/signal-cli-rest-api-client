@@ -4,21 +4,44 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "signal-cli-rest-api-client"
-version = "0.0.1"
-description = "Async Python client for the signal-cli-rest-api."
+version = "0.1.0"
+description = "Async Python client for the signal-cli-rest-api (json-rpc mode)."
 readme = "README.md"
-requires-python = ">=3.8"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+    {name = "whogben"},
+]
+keywords = ["signal", "signal-cli", "async", "aiohttp", "messaging"]
 classifiers = [
-    "Programming Language :: Python :: 3",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Typing :: Typed",
+    "Framework :: AsyncIO",
 ]
 dependencies = [
-    "aiohttp",
+    "aiohttp>=3.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "python-dotenv>=1.0",
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/example/signal-cli-rest-api-client"
+Homepage = "https://github.com/whogben/signal-cli-rest-api-client"
+Repository = "https://github.com/whogben/signal-cli-rest-api-client"
+Issues = "https://github.com/whogben/signal-cli-rest-api-client/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
